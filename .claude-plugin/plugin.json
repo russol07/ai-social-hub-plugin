@@ -1,0 +1,12 @@
+{
+  "name": "ai-social-hub-by-makebox",
+  "displayName": "AI Social Hub by MakeBox",
+  "version": "0.4.0",
+  "description": "Connect an authorized CRM location for social planning, contacts, conversations, calendars and deals. Sign in to MakeBox and connect your location; MCP access is a separate subscription.",
+  "author": {"name": "MakeBox AI"},
+  "homepage": "https://social.makebox.ai/",
+  "repository": "https://github.com/russol07/ai-social-hub-plugin",
+  "license": "LicenseRef-MakeBox-Proprietary",
+  "keywords": ["social media", "social planner", "crm", "instagram", "facebook", "calendar", "booking", "customer conversations", "mcp"],
+  "privacyPolicyUrl": "https://makebox.ai/privacy"
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ai-social-hub": {
+      "type": "http",
+      "url": "https://social.makebox.ai/mcp"
+    }
+  }
+}

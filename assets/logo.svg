@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="MakeBox Social">
+  <defs>
+    <linearGradient id="body" x1="24" y1="32" x2="230" y2="218" gradientUnits="userSpaceOnUse"><stop stop-color="#a22bff"/><stop offset=".55" stop-color="#580ae2"/><stop offset="1" stop-color="#3a08a8"/></linearGradient>
+    <linearGradient id="ribbon" x1="45" y1="203" x2="198" y2="143" gradientUnits="userSpaceOnUse"><stop stop-color="#7217f7"/><stop offset=".55" stop-color="#c05bff"/><stop offset="1" stop-color="#922df5"/></linearGradient>
+  </defs>
+  <path fill="url(#body)" d="M111 20a34 34 0 0 1 34 0l75 46a31 31 0 0 1 15 26v100a27 27 0 0 1-42 23l-57-37a15 15 0 0 0-16 0l-57 37a27 27 0 0 1-42-23V92a31 31 0 0 1 15-26zM66 102a7 7 0 0 0-11 6v61l52-33a38 38 0 0 1 42 0l52 33v-61a7 7 0 0 0-11-6l-49 31a24 24 0 0 1-26 0z" fill-rule="evenodd"/>
+  <path fill="url(#ribbon)" d="m34 174 73-46a38 38 0 0 1 42 0l73 46a26 26 0 0 1-28 44l-59-37a13 13 0 0 0-14 0l-59 37a26 26 0 0 1-28-44z"/>
+  <path fill="#4310b8" opacity=".30" d="m130 181 5-3a13 13 0 0 1 14 0l45 28a33 33 0 0 0 20 5l-50-31a34 34 0 0 0-34 1z"/>
+</svg>
