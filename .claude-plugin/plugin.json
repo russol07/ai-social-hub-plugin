@@ -8,8 +8,8 @@
   "repository": "https://github.com/russol07/ai-social-hub-plugin",
   "license": "LicenseRef-MakeBox-Proprietary",
   "keywords": ["social media", "social planner", "crm", "instagram", "facebook", "calendar", "booking", "customer conversations", "mcp"],
-  "privacyPolicyUrl": "https://makebox.ai/privacy",
-  "termsOfServiceUrl": "https://makebox.ai/terms",
+  "privacyPolicyUrl": "https://social.makebox.ai/privacy/",
+  "termsOfServiceUrl": "https://social.makebox.ai/terms/",
   "supportUrl": "https://makebox.ai/contact",
   "documentationUrl": "https://github.com/russol07/ai-social-hub-plugin#readme"
 }
